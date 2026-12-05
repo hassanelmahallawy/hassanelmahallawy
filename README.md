@@ -1,6 +1,6 @@
 ### Hassan Elmahallawy
 
-**Software & Data Engineer · GTM Engineer [@iSkala](https://github.com/hassanelmahallawy)**  
+**Software & Data Engineer · GTM Engineer @ iSkala**
 Alexandria, Egypt · B.Sc. Computer & Data Science (Alexandria University, 2025)
 
 I work at the intersection of data engineering, relational systems, and commercial automation—building streaming pipelines, SQL warehouses, and Python workflows that turn messy operational data into reliable systems.
